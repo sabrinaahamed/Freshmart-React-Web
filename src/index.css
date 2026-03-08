@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+.swiper-pagination-bullet-active {
+  background: #22c55e;
+}
+
+.swiper-pagination {
+  position: relative !important;
+  margin-top: 16px;
+}
